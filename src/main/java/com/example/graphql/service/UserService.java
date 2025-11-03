@@ -11,13 +11,12 @@ public class UserService {
 
     private final UserRepository userRepository;
 
-    public boolean saveUser(User user){
+    public void saveUser(User user){
         try{
             userRepository.save(user);
-            return true;
         }
         catch(Exception e){
-            return false;
+            System.out.println(e);
         }
     }
 }
